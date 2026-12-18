@@ -1,0 +1,1047 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/information-security-measures/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "InformationSecurityMeasuresPage",
+      "patterns": [
+        "/information-security-measures/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/solutions/frameworks/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SolutionsFrameworksPage",
+      "patterns": [
+        "/solutions/frameworks/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/industries/financial-services/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "IndustriesFinancialServicesPage",
+      "patterns": [
+        "/industries/financial-services/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/privacy-policy/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/ai-agents/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformAiAgentsPage",
+      "patterns": [
+        "/platform/ai-agents/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/applications/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformApplicationsPage",
+      "patterns": [
+        "/platform/applications/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/services-and-support/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyServicesAndSupportPage",
+      "patterns": [
+        "/company/services-and-support/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/features/logicgate-ai/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformFeaturesLogicgateAiPage",
+      "patterns": [
+        "/platform/features/logicgate-ai/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformPage",
+      "patterns": [
+        "/platform/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/solutions/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SolutionsPage",
+      "patterns": [
+        "/solutions/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/solutions/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SolutionPage",
+      "patterns": [
+        "/solutions/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/solutions/frameworks/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SolutionsFrameworksListPage",
+      "patterns": [
+        "/solutions/frameworks/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/industries/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "IndustryPage",
+      "patterns": [
+        "/industries/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/integrations/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformIntegrationsPage",
+      "patterns": [
+        "/platform/integrations/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/integrations/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformIntegrationsListPage",
+      "patterns": [
+        "/platform/integrations/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/features/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformFeaturesPage",
+      "patterns": [
+        "/platform/features/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/*/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcesPage",
+      "patterns": [
+        "/resources/*/*",
+        "/resources/webinar/automate-to-accelerate-overcoming-staffing-and-compliance-challenges-webinar/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcePage",
+      "patterns": [
+        "/resources/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/webinar/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcesWebinarPage",
+      "patterns": [
+        "/resources/webinar/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/industries/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "IndustriesPage",
+      "patterns": [
+        "/industries/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/solutions/frameworks/iso-27001-2/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SolutionsFrameworksIso27001Page",
+      "patterns": [
+        "/solutions/frameworks/iso-27001-2/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/about-us/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyAboutUsPage",
+      "patterns": [
+        "/company/about-us/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/reports/gartner-magic-quadrant-for-grc-tools-assurance-leaders/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcesReportsGartnerMagicPage",
+      "patterns": [
+        "/resources/reports/gartner-magic-quadrant-for-grc-tools-assurance-leaders/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/solutions/team/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SolutionsTeamPage",
+      "patterns": [
+        "/solutions/team/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/news/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "NewsPage",
+      "patterns": [
+        "/news/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/author/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "AuthorPage",
+      "patterns": [
+        "/author/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/blog/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/applications/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformApplicationsListPage",
+      "patterns": [
+        "/platform/applications/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/events/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "EventsPage",
+      "patterns": [
+        "/events/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/events/agility-2027/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "EventsAgilityPage",
+      "patterns": [
+        "/events/agility-2027/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/events/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "EventPage",
+      "patterns": [
+        "/events/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/careers/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyCareersPage",
+      "patterns": [
+        "/company/careers/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/explore/customer-stories/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ExploreCustomerStoriesPage",
+      "patterns": [
+        "/explore/customer-stories/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/explore/customer-stories/col/customer-story/*?",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ExploreCustomerStoriesColPage",
+      "patterns": [
+        "/explore/customer-stories/col/customer-story/*?"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/news/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "NewsListPage",
+      "patterns": [
+        "/news/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/risk-cloud-exchange/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "RiskCloudExchangePage",
+      "patterns": [
+        "/risk-cloud-exchange/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/config-newton/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformConfigNewtonPage",
+      "patterns": [
+        "/platform/config-newton/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/events/agent-bash/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "EventsAgentBashPage",
+      "patterns": [
+        "/events/agent-bash/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/reports/logicgate-introduces-config-newton-the-first-agentic-grc-engineer/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcesReportsLogicgateIntroducesPage",
+      "patterns": [
+        "/resources/reports/logicgate-introduces-config-newton-the-first-agentic-grc-engineer/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/*/*#2",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "Resources2Page",
+      "patterns": [
+        "/resources/*/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/explore/reports",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ExploreReportsPage",
+      "patterns": [
+        "/explore/reports"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/explore/reports/col/report/*?",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ExploreReportsColReportPage",
+      "patterns": [
+        "/explore/reports/col/report/*?"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/developer/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "DeveloperListPage",
+      "patterns": [
+        "/developer/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/developer/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "DeveloperPage",
+      "patterns": [
+        "/developer/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/trust/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "TrustPage",
+      "patterns": [
+        "/trust/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/request-a-demo/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "RequestADemoPage",
+      "patterns": [
+        "/request-a-demo/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/customer-resources/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CustomerResourcesPage",
+      "patterns": [
+        "/customer-resources/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/services-description/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ServicesDescriptionPage",
+      "patterns": [
+        "/services-description/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/customer-support-policy/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CustomerSupportPolicyPage",
+      "patterns": [
+        "/customer-support-policy/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/leadership/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyLeadershipPage",
+      "patterns": [
+        "/company/leadership/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/transfer-mechanisms-site/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "TransferMechanismsSitePage",
+      "patterns": [
+        "/transfer-mechanisms-site/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/features/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformFeaturesListPage",
+      "patterns": [
+        "/platform/features/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/data-processing-addendum/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "DataProcessingAddendumPage",
+      "patterns": [
+        "/data-processing-addendum/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/explore/resources/col/resource/*?",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ExploreResourcesColResourcePage",
+      "patterns": [
+        "/explore/resources/col/resource/*?"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/data-processing-addendum-2023-8/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "DataProcessingAddendum2Page",
+      "patterns": [
+        "/data-processing-addendum-2023-8/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/privacy-policy-2024-6-27/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PrivacyPolicy6Page",
+      "patterns": [
+        "/privacy-policy-2024-6-27/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/subscription-services-agreement/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SubscriptionServicesAgreementPage",
+      "patterns": [
+        "/subscription-services-agreement/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/partners/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyPartnersListPage",
+      "patterns": [
+        "/company/partners/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/partners/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyPartnersPage",
+      "patterns": [
+        "/company/partners/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/partners/crowe/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyPartnersCrowePage",
+      "patterns": [
+        "/company/partners/crowe/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/vulnerability-disclosure/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "VulnerabilityDisclosurePage",
+      "patterns": [
+        "/vulnerability-disclosure/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/pricing/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformPricingPage",
+      "patterns": [
+        "/platform/pricing/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/reports/forrester-wave-third-party-risk-management-platforms-q1-2026/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcesReportsForresterWavePage",
+      "patterns": [
+        "/resources/reports/forrester-wave-third-party-risk-management-platforms-q1-2026/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyPage",
+      "patterns": [
+        "/company/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/subscription-services-agreement-uk/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SubscriptionServicesAgreementUkPage",
+      "patterns": [
+        "/subscription-services-agreement-uk/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/trial-end-user-license-agreement/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "TrialEndUserLicensePage",
+      "patterns": [
+        "/trial-end-user-license-agreement/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/contact-us/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyContactUsPage",
+      "patterns": [
+        "/company/contact-us/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/event-terms-and-conditions/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "EventTermsAndConditionsPage",
+      "patterns": [
+        "/event-terms-and-conditions/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/subprocessors/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "SubprocessorsPage",
+      "patterns": [
+        "/subprocessors/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/company/why-logicgate/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "CompanyWhyLogicgatePage",
+      "patterns": [
+        "/company/why-logicgate/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/whitepapers/5-board-questions-on-emerging-risks-and-grc-strategy-for-risk-leaders/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcesWhitepapers5BoardPage",
+      "patterns": [
+        "/resources/whitepapers/5-board-questions-on-emerging-risks-and-grc-strategy-for-risk-leaders/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/features/risk-cloud-quantify/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformFeaturesRiskCloudPage",
+      "patterns": [
+        "/platform/features/risk-cloud-quantify/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/features/value-realization-tool/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformFeaturesValueRealizationPage",
+      "patterns": [
+        "/platform/features/value-realization-tool/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/resources/reports/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ResourcesReportsPage",
+      "patterns": [
+        "/resources/reports/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/explore/tprm-content-playlist/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "ExploreTprmContentPlaylistPage",
+      "patterns": [
+        "/explore/tprm-content-playlist/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/developer/api-troubleshooting-guide/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "DeveloperApiTroubleshootingGuidePage",
+      "patterns": [
+        "/developer/api-troubleshooting-guide/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform/suites/*",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformSuitesPage",
+      "patterns": [
+        "/platform/suites/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    },
+    {
+      "id": "type:/platform-old/",
+      "kind": "page-type",
+      "introducedAt": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258",
+      "cls": "PlatformOldPage",
+      "patterns": [
+        "/platform-old/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1fc6c2c5a1046cf6987197f6fd2a905549c019053e2e450becbe16846aeae258"
+      }
+    }
+  ]
+}

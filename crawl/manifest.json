@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "221d2350742ab894cb347fb6b0dc567b86cdfba3",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-18T01:38:03.186Z",
+  "command": "suite-builder build https://www.logicgate.ai/",
+  "templates": "crawl/www.logicgate.ai.templates.json",
+  "crawl": "crawl/www.logicgate.ai.crawl.json",
+  "crawlFileSaved": "2026-12-18T01:37:50.467Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "1fc6c2c5a1046cf6",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}
